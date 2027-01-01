@@ -1,0 +1,37 @@
+{
+  "model": "cpu_sl_vinsmono_s779",
+  "group": "SLAM",
+  "stage": "S-run",
+  "metric": "trajectory_skill",
+  "value": 0.9643046025388158,
+  "baseline": 0.0,
+  "criteria": {
+    "metric_min": 0.9
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2027-01-02 02:39:57",
+  "extra": {
+    "ate_m": 0.12647554569846856,
+    "ate_reference_m": 3.543189169864272,
+    "reference": "still",
+    "path_points": 401,
+    "seconds_per_run": 102.0,
+    "light_reimplementation": true,
+    "data": "simulated",
+    "seed": 779,
+    "path_length_m": 62.847663061901045,
+    "oldest_frame_marginalised": 310,
+    "frames": 401,
+    "gyro_bias_error": 0.000758038353798851,
+    "acc_bias_error": 0.025728307838794297,
+    "ate_imu_only_m": 46.97771361336434,
+    "peak_vram_gb": 0.0,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": null,
+  "last10_loss": null,
+  "steps": 0,
+  "gpu_h": 0.057,
+  "end": "2027-01-02 02:43:21"
+}
